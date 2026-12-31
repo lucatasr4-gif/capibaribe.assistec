@@ -1,0 +1,743 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ============================================================
+       CAPIBARIBE ASSISTEC — Landing page (1 página)
+       Para publicar: abra este index.html + a pasta assets/.
+       Edite TODOS os dados (WhatsApp, endereço, horário, Instagram
+       e serviços) no objeto CONFIG, no topo do <script> no fim
+       desta página. Os valores abaixo (meta/schema) espelham a
+       CONFIG — ajuste-os também ao trocar o número/endereço.
+       ============================================================ -->
+
+  <title>Capibaribe Assistec — Manutenção de Eletrônicos em Recife, PE</title>
+  <meta name="description" content="Montagem de desktops e watercooler custom, placas-mãe, GPUs e reballing, manutenção física e lógica e reparo de celulares na Várzea, Recife. Orçamento pelo WhatsApp, com garantia.">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0B2E78">
+  <!-- TROCAR pelo domínio real quando publicar -->
+  <link rel="canonical" href="https://www.capibaribeassistec.com.br/">
+
+  <!-- Open Graph (prévia bonita ao compartilhar no WhatsApp) -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Capibaribe Assistec">
+  <meta property="og:title" content="Capibaribe Assistec — Manutenção de Eletrônicos em Recife, PE">
+  <meta property="og:description" content="Placas-mãe, GPUs e reballing, montagem de desktops e manutenção física e lógica: peça um orçamento rápido pelo WhatsApp, com garantia.">
+  <meta property="og:url" content="https://www.capibaribeassistec.com.br/">
+  <meta property="og:image" content="https://www.capibaribeassistec.com.br/assets/logo.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="480">
+  <meta property="og:image:height" content="247">
+  <meta property="og:image:alt" content="Logo da Capibaribe Assistec — capivara com circuitos em azul marinho e verde-água">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Capibaribe Assistec — Manutenção de Eletrônicos em Recife, PE">
+  <meta name="twitter:description" content="Orçamento rápido pelo WhatsApp para montagem de desktops e watercooler custom, placas-mãe, GPUs e reballing e reparo de celulares no Recife.">
+  <meta name="twitter:image" content="https://www.capibaribeassistec.com.br/assets/logo.png">
+
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="icon" href="assets/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+
+  <!-- Schema.org: negócio local (ajustar telefone/endereço junto com a CONFIG) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Capibaribe Assistec",
+    "description": "Assistência técnica na Várzea, Recife – PE: montagem de desktops e watercooler custom, placas-mãe, GPUs e reballing, manutenção física e lógica, reparo de celulares e atendimento a domicílio sob consulta.",
+    "url": "https://www.capibaribeassistec.com.br/",
+    "hasMap": "https://www.google.com/maps/place/Capibaribe+Assist%C3%A9c/@0,0,15z/data=!4m17!1m10!3m9!1s0xe02e55ee2323a59:0x36408f55cdde579b!2sCapibaribe+Assist%C3%A9c!8m2!3d-8.0404704!4d-34.9481899!10e5!14m1!1BCgIgAQ!16s%2Fg%2F11_2jhxqdg!3m5!1s0xe02e55ee2323a59:0x36408f55cdde579b!8m2!3d-8.0404704!4d-34.9481899!16s%2Fg%2F11_2jhxqdg?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+    "telephone": "+5581971131614",
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "5.0", "reviewCount": "15" },
+    "image": "https://www.capibaribeassistec.com.br/assets/logo.png",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Rua Artur Wanderley, 221 – Várzea",
+      "addressLocality": "Recife",
+      "addressRegion": "PE",
+      "postalCode": "50740-310",
+      "addressCountry": "BR"
+    },
+    "geo": { "@type": "GeoCoordinates", "latitude": -8.0404704, "longitude": -34.9481899 },
+    "areaServed": ["Iputinga, Recife, PE", "Várzea, Recife, PE", "Recife, PE", "Camaragibe, PE"],
+    "sameAs": ["https://www.instagram.com/capibaribe_assistec"],
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "Serviços de manutenção",
+      "itemListElement": [
+        "Montagem de desktops e watercooler custom", "Placas-mãe, GPUs e reballing",
+        "Manutenção física e lógica", "Reparo de celulares", "Atendimento a domicílio"
+      ]
+    }
+  }
+  </script>
+
+  <!-- Schema.org: FAQ (mesmas respostas visíveis na seção FAQ) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Pedir orçamento custa alguma coisa?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Não. Você manda o modelo do aparelho e o que aconteceu pelo WhatsApp e recebe o valor e o prazo, sem compromisso." }
+      },
+      {
+        "@type": "Question",
+        "name": "Quanto tempo demora o reparo?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Depende do serviço e da peça. A gente passa o prazo junto com o orçamento, antes de qualquer reparo — e você aprova sabendo quanto vai demorar." }
+      },
+      {
+        "@type": "Question",
+        "name": "Preciso aprovar o orçamento antes do reparo?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Sim. A gente só começa depois da sua aprovação. Se o reparo não compensar financeiramente, avisamos antes — você decide." }
+      },
+      {
+        "@type": "Question",
+        "name": "O reparo tem garantia?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Tem. Todo reparo é testado antes da entrega e tem garantia. Se o mesmo problema voltar, traga o aparelho de volta que resolvemos." }
+      },
+      {
+        "@type": "Question",
+        "name": "Vocês fazem entrega?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Temos opção de entrega sob consulta para Iputinga, Várzea, Recife e Camaragibe. É só combinar pelo WhatsApp." }
+      }
+    ]
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>document.documentElement.classList.add('js')</script>
+
+  <style>
+    /* ===== Tokens (DESIGN1.md adaptado à logo) ===== */
+    :root{
+      --primary:#0B2E78;          /* azul marinho da logo (era #2142e7) */
+      --primary-hover:#072056;    /* era #182fa5 */
+      --accent:#0E8A8A;           /* verde-água da logo — uso mínimo */
+      --ink:#111827;
+      --body:#4b5563;
+      --slate-700:#374151;
+      --muted:#70747d;
+      --bg:#f9fafb;
+      --surface:#ffffff;
+      --surface-2:#f3f4f6;
+      --line:#e5e7eb;
+      --font:'Inter', ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+
+      /* Elevação em camadas (DESIGN1), anel do CTA em --primary-hover */
+      --shadow-primary: rgba(17,24,39,.04) 0 2px 2px -1px, rgba(17,24,39,.04) 0 4px 4px -2px,
+        rgba(17,24,39,.04) 0 8px 8px 0, rgba(17,24,39,.04) 0 16px 16px 0,
+        rgba(17,24,39,.04) 0 32px 32px 0, rgb(7,32,86) 0 0 0 1px;
+      --shadow-ghost: rgba(17,24,39,.04) 0 2px 2px -1px, rgba(17,24,39,.04) 0 4px 4px -2px,
+        rgba(17,24,39,.04) 0 8px 8px 0, rgba(17,24,39,.04) 0 16px 16px 0,
+        rgba(17,24,39,.04) 0 32px 32px 0, rgba(17,24,39,.16) 0 0 0 1px;
+      --shadow-card: rgba(17,24,39,.12) 0 0 0 1px, rgba(17,24,39,.03) 0 2px 2px -2px,
+        rgba(17,24,39,.03) 0 4px 4px 0, rgba(17,24,39,.03) 0 8px 8px 0, rgba(17,24,39,.03) 0 16px 16px 0;
+    }
+    *{margin:0;padding:0;box-sizing:border-box}
+    html{scroll-padding-top:84px}
+    body{background-color:var(--bg);color:var(--body);font-family:var(--font);font-size:16px;line-height:1.56;
+      -webkit-font-smoothing:antialiased;font-feature-settings:'cv11','ss01';
+      background-image:radial-gradient(1100px 520px at 85% -4%, rgba(11,46,120,.05), transparent 60%),
+        radial-gradient(900px 480px at -8% 22%, rgba(14,138,138,.035), transparent 60%)}
+    ::selection{background:var(--primary);color:#fff}
+    a{color:inherit;text-decoration:none}
+    img{max-width:100%;display:block}
+    :focus-visible{outline:2px solid var(--primary);outline-offset:2px}
+    main:focus{outline:none}
+    .container{max-width:1200px;margin:0 auto;padding:0 20px}
+    @media(min-width:768px){.container{padding:0 24px}}
+
+    h1,h2,h3{color:var(--ink)}
+    .section{padding:56px 0}
+    @media(min-width:768px){.section{padding:80px 0}}
+    .bg-canvas{background:transparent}
+    .bg-white{background:#fff;border-top:1px solid rgba(17,24,39,.06)}
+    .skip-link{position:absolute;left:-9999px;top:0;z-index:100;background:#fff;color:var(--primary);
+      font-weight:600;font-size:16px;padding:12px 16px;border-radius:0 0 12px 0;box-shadow:var(--shadow-card)}
+    .skip-link:focus{left:0}
+    .js [data-reveal]{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}
+    .js [data-reveal].in{opacity:1;transform:none}
+    .section-head{max-width:720px;margin:0 auto 48px;text-align:center}
+    .section-head h2{font-size:clamp(30px,4.5vw,38px);font-weight:700;line-height:1.18;letter-spacing:-.02em}
+    .section-head p{margin-top:12px;font-size:18px;line-height:1.56}
+
+    /* ===== Botões ===== */
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;
+      padding:10px 20px;border-radius:12px;font-size:16px;font-weight:600;line-height:1.3;
+      transition:background .15s ease, transform .15s ease;cursor:pointer}
+    .btn:hover{transform:translateY(-1px)}
+    .btn:active{transform:translateY(1px)}
+    .btn-primary{background-color:var(--primary);background-image:linear-gradient(180deg, rgba(255,255,255,.09), rgba(255,255,255,0));
+      color:#fff;box-shadow:var(--shadow-primary)}
+    .btn-primary:hover{background:var(--primary-hover)}
+    .btn-ghost{background:#fff;color:var(--ink);box-shadow:var(--shadow-ghost)}
+    .btn-ghost:hover{background:var(--surface-2)}
+    .btn svg{flex:none}
+
+    /* ===== Navbar ===== */
+    .navbar{position:sticky;top:0;z-index:50;height:64px;background:rgba(255,255,255,.85);
+      -webkit-backdrop-filter:blur(12px) saturate(1.5);backdrop-filter:blur(12px) saturate(1.5);
+      border-bottom:1px solid var(--line);box-shadow:0 1px 0 rgba(17,24,39,.03)}
+    .navbar-in{height:64px;display:flex;align-items:center;gap:32px}
+    .brand{display:inline-flex;align-items:center;flex:none}
+    .brand img{height:46px;width:auto;max-width:230px;object-fit:contain}
+    .brand-text{display:none;font-size:20px;font-weight:700;letter-spacing:-.02em;color:var(--primary)}
+    .brand-text span{color:var(--accent);font-weight:600}
+    .brand.sem-logo img{display:none}
+    .brand.sem-logo .brand-text{display:inline}
+    .nav-links{display:none;align-items:center;gap:28px}
+    .nav-links a{font-size:16px;font-weight:500;color:var(--body);padding:8px 4px}
+    .nav-links a:hover{color:var(--slate-700);text-decoration:underline;text-underline-offset:4px}
+    .navbar .btn{margin-left:auto;padding:8px 16px;font-size:15px;min-height:44px}
+    @media(min-width:768px){.nav-links{display:flex}}
+    @media(max-width:480px){.brand img{height:34px;max-width:150px}.navbar .btn{font-size:14px;padding:8px 12px}}
+
+    /* ===== Hero (único gradiente da página) ===== */
+    .hero{padding:64px 0 72px;text-align:center;
+      background:
+        radial-gradient(ellipse 85% 95% at 50% 38%, #ffffff 0%, #ffffff 46%, rgba(11,46,120,.10) 80%, rgba(11,46,120,.20) 100%),
+        radial-gradient(circle, rgba(11,46,120,.07) 1px, transparent 1px),
+        linear-gradient(rgba(11,46,120,.035) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(11,46,120,.035) 1px, transparent 1px),
+        linear-gradient(115deg, rgba(11,46,120,.14) 0%, rgba(255,255,255,0) 45%, rgba(14,138,138,.10) 100%);
+      background-size:auto, 28px 28px, 72px 72px, 72px 72px, auto}
+    @media(min-width:768px){.hero{padding:88px 0 104px}}
+    .hero-badge{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);
+      border-radius:9999px;padding:10px 18px;font-size:14px;font-weight:500;color:var(--body);
+      box-shadow:0 1px 2px rgba(17,24,39,.05), 0 8px 16px -8px rgba(17,24,39,.10)}
+    .hero-badge strong{font-weight:600;color:var(--ink)}
+    .hero h1{max-width:840px;margin:24px auto 0;font-size:clamp(36px,6vw,52px);font-weight:700;
+      line-height:1.12;letter-spacing:-.025em}
+    .hero-sub{max-width:640px;margin:20px auto 0;font-size:18px;line-height:1.56}
+    .hero-ctas{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:32px}
+    .hero-ctas .btn{min-height:48px;padding:12px 24px}
+    .hero-note{margin-top:20px;font-size:14px;color:var(--body)}
+    .hero-note .stars{vertical-align:-1px;margin-right:2px}
+    .hero-note strong{color:var(--ink);font-weight:600}
+    .review-card .stars{margin-bottom:10px}
+    @media(max-width:480px){.hero-ctas{flex-direction:column}.hero-ctas .btn{width:100%}}
+
+    /* ===== Card de serviços ===== */
+    .content-card{background:var(--surface);border:1px solid var(--line);border-radius:16px;
+      padding:24px;box-shadow:var(--shadow-card)}
+    @media(min-width:768px){.content-card{padding:32px}}
+    .services-grid{list-style:none;display:grid;grid-template-columns:1fr;gap:8px 40px}
+    @media(min-width:768px){.services-grid{grid-template-columns:1fr 1fr;column-gap:48px}}
+    .service-item{display:flex;gap:12px;align-items:flex-start;padding:12px;border-radius:12px;transition:background .15s ease}
+    .service-item:hover,.service-item:focus-visible{background:var(--bg)}
+    .service-check{flex:none;width:24px;height:24px;margin-top:1px;border-radius:9999px;
+      background:rgba(14,138,138,.12);display:grid;place-items:center}
+    .service-item strong{display:block;font-size:16px;font-weight:600;color:var(--ink);line-height:1.4}
+    .service-item small{display:block;font-size:14px;color:var(--body);line-height:1.5;margin-top:2px}
+
+    /* ===== Como funciona ===== */
+    .steps{list-style:none;display:grid;grid-template-columns:1fr;gap:24px;max-width:960px;margin:0 auto}
+    @media(min-width:768px){.steps{grid-template-columns:repeat(3,1fr);gap:32px}}
+    .steps li{display:flex;gap:16px;align-items:flex-start}
+    @media(min-width:768px){.steps li{flex-direction:column;gap:12px}}
+    .step-num{flex:none;width:36px;height:36px;border-radius:9999px;background:var(--surface-2);
+      border:1px solid var(--line);display:grid;place-items:center;font-size:16px;font-weight:700;color:var(--primary)}
+    .steps h3{font-size:18px;font-weight:600;line-height:1.4;margin-bottom:4px}
+    .steps p{font-size:15px}
+
+    /* ===== Por que trazer (3 blocos) ===== */
+    .why-grid{display:grid;grid-template-columns:1fr;gap:16px}
+    @media(min-width:768px){.why-grid{grid-template-columns:repeat(3,1fr);gap:24px}}
+    .why-card,.review-card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:24px;box-shadow:var(--shadow-card)}
+    @media(min-width:768px){.why-card,.review-card{padding:32px}}
+    .why-icon{width:44px;height:44px;border-radius:12px;background:var(--surface-2);border:1px solid var(--line);
+      display:grid;place-items:center;color:var(--primary);margin-bottom:16px}
+    .why-card h3{font-size:20px;font-weight:600;line-height:1.4;letter-spacing:-.007em;margin-bottom:8px}
+
+    /* ===== Avaliações ===== */
+    .rating-line{display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap;margin-top:12px;font-size:18px}
+    .rating-line strong{color:var(--ink);font-weight:700;font-size:20px}
+    .stars{display:inline-flex;align-items:center;gap:2px;color:var(--primary)}
+    .review-grid{display:grid;grid-template-columns:1fr;gap:16px}
+    @media(min-width:768px){.review-grid{grid-template-columns:repeat(3,1fr);gap:24px}}
+    .review-card h3{font-size:16px;font-weight:600;line-height:1.4;margin-bottom:8px}
+    .review-card p{font-size:16px}
+    .why-card,.review-card{transition:translate .2s ease,border-color .2s ease}
+    .why-card:hover,.review-card:hover{translate:0 -3px;border-color:#d9dadc}
+    .reviews-more{text-align:center;margin-top:24px}
+    .reviews-more a{display:inline-flex;align-items:center;min-height:44px;gap:8px;font-size:16px;font-weight:600;color:var(--primary)}
+    .reviews-more a:hover{color:var(--primary-hover);text-decoration:underline}
+
+    /* ===== FAQ ===== */
+    .faq-list{max-width:820px;margin:0 auto;display:flex;flex-direction:column;gap:12px}
+    .faq-item{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:0 24px;box-shadow:var(--shadow-card);
+      display:grid;grid-template-rows:auto 0fr;transition:grid-template-rows .3s ease,border-color .2s ease}
+    .faq-item:hover{border-color:#d9dadc}
+    .faq-item[open]{grid-template-rows:auto 1fr}
+    .faq-item summary{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:44px;
+      padding:14px 0;cursor:pointer;list-style:none;font-size:18px;font-weight:600;color:var(--ink);transition:color .15s ease}
+    .faq-item summary:hover{color:var(--primary)}
+    .faq-item summary::-webkit-details-marker{display:none}
+    .faq-item summary::after{content:"";flex:none;width:10px;height:10px;margin-right:4px;
+      border-right:2px solid var(--primary);border-bottom:2px solid var(--primary);
+      transform:rotate(45deg);transition:transform .2s ease}
+    .faq-item[open] summary::after{transform:rotate(225deg)}
+    .faq-body{overflow:hidden;min-height:0}
+    .faq-item p{padding-bottom:20px}
+
+    /* ===== Localização e contato ===== */
+    .contact-grid{display:grid;grid-template-columns:1fr;gap:32px}
+    @media(min-width:900px){.contact-grid{grid-template-columns:1.15fr .85fr;gap:48px}}
+    .contact-list{list-style:none;display:flex;flex-direction:column;gap:20px;margin-top:24px}
+    .contact-list li{display:flex;gap:12px;align-items:flex-start}
+    .contact-list .why-icon{width:40px;height:40px;margin:0}
+    .contact-list strong{display:block;font-size:16px;font-weight:600;color:var(--ink)}
+    .contact-list span{display:block;font-size:15px}
+    .contact-list a{display:inline-flex;align-items:center;min-height:24px;font-weight:500;color:var(--primary)}
+    .contact-list a:hover{color:var(--primary-hover);text-decoration:underline}
+    .cta-panel{background-image:linear-gradient(135deg, rgba(11,46,120,.09), rgba(14,138,138,.06));
+      background-color:var(--surface-2);border:1px solid rgba(11,46,120,.16);border-radius:16px;padding:24px}
+    @media(min-width:768px){.cta-panel{padding:32px}}
+    .cta-panel h3{font-size:24px;font-weight:700;line-height:1.33;letter-spacing:-.01em;margin-bottom:8px}
+    .cta-panel p{font-size:16px;margin-bottom:20px}
+    .cta-panel .btn{width:100%;margin-bottom:12px}
+    .cta-panel .btn:last-child{margin-bottom:0}
+    @media(min-width:768px){.cta-panel{align-self:start}}
+
+    /* ===== Rodapé ===== */
+    footer{background:#fff;border-top:1px solid var(--line);padding:32px 0}
+    .footer-in{display:flex;flex-direction:column;gap:12px;align-items:flex-start}
+    @media(min-width:768px){.footer-in{flex-direction:row;justify-content:space-between;align-items:center}}
+    .footer-brand{font-size:16px;font-weight:700;letter-spacing:-.01em;color:var(--primary)}
+    .footer-brand span{color:var(--accent);font-weight:600}
+    footer p{font-size:14px;color:var(--muted)}
+    footer a{display:inline-flex;align-items:center;min-height:24px;color:var(--primary);font-weight:500}
+    footer a:hover{text-decoration:underline}
+
+    /* ===== CTA fixo no celular ===== */
+    .mobile-cta{display:none;position:fixed;left:16px;right:16px;bottom:16px;z-index:60;
+      background:var(--primary);color:#fff;font-weight:600;font-size:16px;text-align:center;
+      padding:14px 20px;border-radius:12px;box-shadow:var(--shadow-primary);
+      transition:background .15s ease}
+    .mobile-cta:active{background:var(--primary-hover)}
+    .back-top{position:fixed;right:16px;bottom:16px;z-index:55;width:44px;height:44px;border:0;border-radius:12px;
+      background:var(--primary);color:#fff;display:grid;place-items:center;cursor:pointer;box-shadow:var(--shadow-primary);
+      opacity:0;visibility:hidden;transform:translateY(8px);
+      transition:opacity .2s ease,transform .2s ease,background .15s ease,visibility .2s}
+    .back-top.show{opacity:1;visibility:visible;transform:none}
+    .back-top:hover{background:var(--primary-hover)}
+    .back-top:active{transform:translateY(1px)}
+    @media(max-width:640px){.back-top{bottom:88px}}
+    @media(max-width:640px){
+      .mobile-cta{display:block}
+      body{padding-bottom:88px}
+    }
+    @media(prefers-reduced-motion:reduce){
+      *,*::before,*::after{transition:none!important}
+      .js [data-reveal]{opacity:1;transform:none}
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#inicio">Pular para o conteúdo</a>
+  <svg width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute">
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 6.5"/></symbol>
+  </svg>
+
+  <!-- ===== Navbar ===== -->
+  <header class="navbar">
+    <div class="container navbar-in">
+      <a class="brand" href="#inicio" aria-label="Capibaribe Assistec — início">
+        <img src="assets/logo.png" width="480" height="247" fetchpriority="high" decoding="async"
+             alt="Capibaribe Assistec — assistência técnica em Recife, PE">
+        <span class="brand-text" aria-hidden="true">Capibaribe <span>Assistec</span></span>
+      </a>
+      <nav class="nav-links" aria-label="Navegação principal">
+        <a href="#servicos">Serviços</a>
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#localizacao">Localização</a>
+      </nav>
+      <a class="btn btn-primary" data-wa href="https://wa.me/5581971131614?text=Ol%C3%A1%2C%20Capibaribe%20Assistec!%20Quero%20um%20or%C3%A7amento.%20Pode%20me%20ajudar%3F" target="_blank" rel="noopener noreferrer">Chamar no WhatsApp</a>
+    </div>
+  </header>
+
+  <main id="inicio" tabindex="-1">
+
+    <!-- ===== Hero ===== -->
+    <section class="hero">
+      <div class="container">
+        <p class="hero-badge"><strong>Assistência técnica</strong><span aria-hidden="true">·</span> Recife, PE</p>
+        <h1>Manutenção de eletrônicos em Recife com orçamento rápido</h1>
+        <p class="hero-sub">Montagem de desktops, placa com curto, notebook travando ou celular quebrado? Manda o modelo e o que aconteceu e recebe o valor e o prazo — antes de qualquer reparo.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-primary" data-wa href="https://wa.me/5581971131614?text=Ol%C3%A1%2C%20Capibaribe%20Assistec!%20Quero%20um%20or%C3%A7amento.%20Pode%20me%20ajudar%3F" target="_blank" rel="noopener noreferrer">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.39-1.47-.88-.79-1.47-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.11 3.22 5.1 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.58-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35M12.05 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.82 9.82 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.82 9.82 0 0 1 9.88 9.89c0 5.45-4.44 9.88-9.89 9.88m8.42-18.3A11.82 11.82 0 0 0 12.04 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.48-8.41"/></svg>
+            Pedir orçamento no WhatsApp
+          </a>
+          <a class="btn btn-ghost" href="#servicos">Ver serviços</a>
+        </div>
+        <p class="hero-note"><span class="stars" aria-hidden="true"><svg width="14" height="14" fill="currentColor"><use href="#i-star"/></svg><svg width="14" height="14" fill="currentColor"><use href="#i-star"/></svg><svg width="14" height="14" fill="currentColor"><use href="#i-star"/></svg><svg width="14" height="14" fill="currentColor"><use href="#i-star"/></svg><svg width="14" height="14" fill="currentColor"><use href="#i-star"/></svg></span> <strong>5,0 no Google</strong> · 15 avaliações · Você aprova o orçamento antes de qualquer reparo</p>
+      </div>
+    </section>
+
+    <!-- ===== Serviços ===== -->
+    <section class="section bg-canvas" id="servicos" aria-labelledby="titulo-servicos">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <h2 id="titulo-servicos">O que a gente conserta</h2>
+          <p>De notebook e desktop à placa de vídeo, a avaliação é honesta: a gente te diz o que quebrou, quanto custa e se vale a pena — antes de mexer em qualquer coisa. Toque em um serviço para pedir orçamento dele.</p>
+        </div>
+        <div class="content-card" data-reveal>
+          <!-- Fallback sem JS. Com JS, só os hrefs são sincronizados a partir de CONFIG.servicos. -->
+          <ul class="services-grid" id="lista-servicos">
+            <li><a class="service-item" href="https://wa.me/5581971131614?text=Ol%C3%A1%2C%20Capibaribe%20Assistec!%20Preciso%20de%20or%C3%A7amento%20para%3A%20Montagem%20de%20desktops%20e%20watercooler%20custom.%0AAparelho%20e%20modelo%3A%20%0AProblema%3A" target="_blank" rel="noopener noreferrer">
+              <span class="service-check" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#0E8A8A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><use href="#i-check"/></svg></span>
+              <span><strong>Montagem de desktops e watercooler custom</strong><small>Setups sob medida, montagem completa e loops personalizados.</small></span></a></li>
+            <li><a class="service-item" href="https://wa.me/5581971131614?text=Ol%C3%A1%2C%20Capibaribe%20Assistec!%20Preciso%20de%20or%C3%A7amento%20para%3A%20Placas-m%C3%A3e%2C%20GPUs%20e%20reballing.%0AAparelho%20e%20modelo%3A%20%0AProblema%3A" target="_blank" rel="noopener noreferrer">
+              <span class="service-check" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#0E8A8A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><use href="#i-check"/></svg></span>
+              <span><strong>Placas-mãe, GPUs e reballing</strong><small>Reparo de curto, BGA (reballing), troca de memória VRAM e diagnóstico avançado.</small></span></a></li>
+            <li><a class="service-item" href="https://wa.me/5581971131614?text=Ol%C3%A1%2C%20Capibaribe%20Assistec!%20Preciso%20de%20or%C3%A7amento%20para%3A%20Manuten%C3%A7%C3%A3o%20f%C3%ADsica%20e%20l%C3%B3gica.%0AAparelho%20e%20modelo%3A%20%0AProblema%3A" target="_blank" rel="noopener noreferrer">
+              <span class="service-check" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#0E8A8A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><use href="#i-check"/></svg></span>
+              <span><strong>Manutenção física e lógica</strong><small>Limpeza preventiva, revisão térmica, ajustes de sistema e testes em bancada.</small></span></a></li>
+            <li><a class="service-item" href="https://wa.me/5581971131614?text=Ol%C3%A1%2C%20Capibaribe%20Assistec!%20Preciso%20de%20or%C3%A7amento%20para%3A%20Reparo%20de%20celulares.%0AAparelho%20e%20modelo%3A%20%0AProblema%3A" target="_blank" rel="noopener noreferrer">
+              <span class="service-check" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#0E8A8A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><use href="#i-check"/></svg></span>
+              <span><strong>Reparo de celulares</strong><small>Troca de tela, bateria, conector de carga e reparo de placa.</small></span></a></li>
+            <li><a class="service-item" href="https://wa.me/5581971131614?text=Ol%C3%A1%2C%20Capibaribe%20Assistec!%20Preciso%20de%20or%C3%A7amento%20para%3A%20Atendimento%20a%20domic%C3%ADlio.%0AAparelho%20e%20modelo%3A%20%0AProblema%3A" target="_blank" rel="noopener noreferrer">
+              <span class="service-check" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#0E8A8A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><use href="#i-check"/></svg></span>
+              <span><strong>Atendimento a domicílio</strong><small>Suporte e visita técnica sob consulta, junto com retirada e entrega em Iputinga, Várzea, Recife e Camaragibe.</small></span></a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Como funciona ===== -->
+    <section class="section bg-white" id="como-funciona" aria-labelledby="titulo-como-funciona">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <h2 id="titulo-como-funciona">Como funciona</h2>
+          <p>Simples, sem enrolação — você acompanha cada etapa.</p>
+        </div>
+        <ol class="steps">
+          <li data-reveal>
+            <span class="step-num" aria-hidden="true">1</span>
+            <div><h3>Chama no WhatsApp</h3><p>Manda o modelo do aparelho e uma foto ou vídeo do problema. Quanto mais claro, mais rápido a gente entende o que houve.</p></div>
+          </li>
+          <li data-reveal>
+            <span class="step-num" aria-hidden="true">2</span>
+            <div><h3>Recebe o orçamento</h3><p>Valor e prazo na conversa, sem compromisso. Se não valer a pena consertar, falamos na lata.</p></div>
+          </li>
+          <li data-reveal>
+            <span class="step-num" aria-hidden="true">3</span>
+            <div><h3>Retira funcionando</h3><p>Reparo feito e testado, com garantia. Você confere o aparelho funcionando antes de pagar.</p></div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== Por que trazer seu aparelho ===== -->
+    <section class="section bg-canvas" id="porque" aria-labelledby="titulo-porque">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <h2 id="titulo-porque">Por que trazer seu aparelho</h2>
+        </div>
+        <div class="why-grid">
+          <article class="why-card" data-reveal>
+            <span class="why-icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 13h6M9 17h4"/></svg></span>
+            <h3>Você aprova antes do reparo</h3>
+            <p>Você sabe o valor e o prazo antes de qualquer serviço. Nada de surpresa na hora de pagar.</p>
+          </article>
+          <article class="why-card" data-reveal>
+            <span class="why-icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-3.6 8-10V5l-8-3-8 3v7c0 6.4 8 10 8 10z"/><path d="m9 11.5 2 2 4-4.5"/></svg></span>
+            <h3>Garantia na manutenção</h3>
+            <p>Reparo testado e com garantia. Se o mesmo problema voltar, traga de volta que resolvemos.</p>
+          </article>
+          <article class="why-card" data-reveal>
+            <span class="why-icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h7l-1 8 10-12h-7l1-8z"/></svg></span>
+            <h3>Atendimento rápido em Recife</h3>
+            <p>Assistência local, pertinho de você. Manda mensagem que respondemos no horário de atendimento.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Avaliações ===== -->
+    <section class="section bg-white" id="avaliacoes" aria-labelledby="titulo-avaliacoes">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <h2 id="titulo-avaliacoes">Avaliações de clientes</h2>
+          <p class="rating-line">
+            <span class="stars" role="img" aria-label="5 de 5 estrelas"><svg width="22" height="22" fill="currentColor" aria-hidden="true"><use href="#i-star"/></svg><svg width="22" height="22" fill="currentColor" aria-hidden="true"><use href="#i-star"/></svg><svg width="22" height="22" fill="currentColor" aria-hidden="true"><use href="#i-star"/></svg><svg width="22" height="22" fill="currentColor" aria-hidden="true"><use href="#i-star"/></svg><svg width="22" height="22" fill="currentColor" aria-hidden="true"><use href="#i-star"/></svg></span>
+            <span><strong><span data-avaliacao="nota">5,0</span> no Google</strong> · com base em <span data-avaliacao="total">15</span> avaliações</span>
+          </p>
+        </div>
+        <!-- Fallback sem JS. Com JS, nota, total e textos são sincronizados a partir de CONFIG.avaliacoes. -->
+        <div class="review-grid" id="grade-avaliacoes">
+          <article class="review-card" data-reveal>
+            <span class="stars" aria-hidden="true"><svg width="14" height="14" fill="currentColor"><use href="#i-star"/></svg><svg width="14" height="14" fill="currentColor"><use href="#i-star"/></svg><svg width="14" height="14" fill="currentColor"><use href="#i-star"/></svg><svg width="14" height="14" fill="currentColor"><use href="#i-star"/></svg><svg width="14" height="14" fill="currentColor"><use href="#i-star"/></svg></span>
+            <h3>Matheus Valentim</h3>
+            <p>“Excelente profissional, atendimento maravilhoso, sem sombra de dúvidas voltarei mais vezes.”</p>
+          </article>
+          <article class="review-card" data-reveal>
+            <span class="stars" aria-hidden="true"><svg width="14" height="14" fill="currentColor"><use href="#i-star"/></svg><svg width="14" height="14" fill="currentColor"><use href="#i-star"/></svg><svg width="14" height="14" fill="currentColor"><use href="#i-star"/></svg><svg width="14" height="14" fill="currentColor"><use href="#i-star"/></svg><svg width="14" height="14" fill="currentColor"><use href="#i-star"/></svg></span>
+            <h3>Dayane Santana</h3>
+            <p>“O profissional sempre esclarece as dúvidas e trabalha de forma impecável. Trabalho excelente!”</p>
+          </article>
+          <article class="review-card" data-reveal>
+            <span class="stars" aria-hidden="true"><svg width="14" height="14" fill="currentColor"><use href="#i-star"/></svg><svg width="14" height="14" fill="currentColor"><use href="#i-star"/></svg><svg width="14" height="14" fill="currentColor"><use href="#i-star"/></svg><svg width="14" height="14" fill="currentColor"><use href="#i-star"/></svg><svg width="14" height="14" fill="currentColor"><use href="#i-star"/></svg></span>
+            <h3>Anderson Nascimento</h3>
+            <p>“Ótimo trabalho, excelente profissional.”</p>
+          </article>
+        </div>
+        <p class="reviews-more"><a data-config-href="mapa" href="https://www.google.com/maps/place/Capibaribe+Assist%C3%A9c/@0,0,15z/data=!4m17!1m10!3m9!1s0xe02e55ee2323a59:0x36408f55cdde579b!2sCapibaribe+Assist%C3%A9c!8m2!3d-8.0404704!4d-34.9481899!10e5!14m1!1BCgIgAQ!16s%2Fg%2F11_2jhxqdg!3m5!1s0xe02e55ee2323a59:0x36408f55cdde579b!8m2!3d-8.0404704!4d-34.9481899!16s%2Fg%2F11_2jhxqdg?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">Ver todas no Google <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
+      </div>
+    </section>
+
+    <!-- ===== FAQ ===== -->
+    <section class="section bg-canvas" id="faq" aria-labelledby="titulo-faq">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <h2 id="titulo-faq">Perguntas frequentes</h2>
+        </div>
+        <div class="faq-list" data-reveal>
+          <details class="faq-item">
+            <summary>Pedir orçamento custa alguma coisa?</summary>
+            <div class="faq-body"><p>Não. Você manda o modelo do aparelho e o que aconteceu pelo WhatsApp e recebe o valor e o prazo, sem compromisso.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>Quanto tempo demora o reparo?</summary>
+            <div class="faq-body"><p>Depende do serviço e da peça. A gente passa o prazo junto com o orçamento, antes de qualquer reparo — e você aprova sabendo quanto vai demorar.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>Preciso aprovar o orçamento antes do reparo?</summary>
+            <div class="faq-body"><p>Sim. A gente só começa depois da sua aprovação. Se o reparo não compensar financeiramente, avisamos antes — você decide.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>O reparo tem garantia?</summary>
+            <div class="faq-body"><p>Tem. Todo reparo é testado antes da entrega e tem garantia. Se o mesmo problema voltar, traga o aparelho de volta que resolvemos.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>Vocês fazem entrega?</summary>
+            <div class="faq-body"><p>Temos opção de entrega sob consulta para Iputinga, Várzea, Recife e Camaragibe. É só combinar pelo WhatsApp.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Localização e contato ===== -->
+    <section class="section bg-white" id="localizacao" aria-labelledby="titulo-localizacao">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <h2 id="titulo-localizacao">Onde estamos e como falar com a gente</h2>
+          <p>Passa aqui ou manda mensagem — o atendimento é em Recife, PE.</p>
+        </div>
+        <div class="content-card" data-reveal>
+          <div class="contact-grid">
+            <ul class="contact-list">
+              <li>
+                <span class="why-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+                <div><strong>Endereço</strong><span data-config="endereco">Rua Artur Wanderley, 221 – Várzea<br>Recife – PE, 50740-310</span></div>
+              </li>
+              <li>
+                <span class="why-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M1 8h13v8H1zM14 11h4l3 3v2h-7z"/><circle cx="6" cy="18" r="1.8"/><circle cx="17.5" cy="18" r="1.8"/></svg></span>
+                <div><strong>Área atendida</strong><span data-config="area">Iputinga, Várzea, Recife e Camaragibe<br>Visita técnica sob consulta, com retirada e entrega</span></div>
+              </li>
+              <li>
+                <span class="why-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+                <div><strong>Horário de atendimento</strong><span data-config="horario">Abre às 09:00 · Consultar disponibilidade</span></div>
+              </li>
+              <li>
+                <span class="why-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.25a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z"/></svg></span>
+                <div><strong>WhatsApp</strong><span><a data-wa data-config-texto="whatsappExibicao" href="https://wa.me/5581971131614?text=Ol%C3%A1%2C%20Capibaribe%20Assistec!%20Quero%20um%20or%C3%A7amento.%20Pode%20me%20ajudar%3F" target="_blank" rel="noopener noreferrer">(81) 97113-1614</a></span></div>
+              </li>
+              <li>
+                <span class="why-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="2.5" width="19" height="19" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1" fill="currentColor" stroke="none"/></svg></span>
+                <div><strong>Instagram</strong><span><a data-config-href="instagram" href="https://www.instagram.com/capibaribe_assistec" target="_blank" rel="noopener noreferrer" data-config-texto="instagramUsuario">@capibaribe_assistec</a></span></div>
+              </li>
+            </ul>
+            <div class="cta-panel">
+              <h3>Descubra se vale a pena consertar</h3>
+              <p>Manda o modelo e o problema agora e recebe o orçamento sem sair de casa.</p>
+              <a class="btn btn-primary" data-wa href="https://wa.me/5581971131614?text=Ol%C3%A1%2C%20Capibaribe%20Assistec!%20Quero%20um%20or%C3%A7amento.%20Pode%20me%20ajudar%3F" target="_blank" rel="noopener noreferrer">Pedir orçamento no WhatsApp</a>
+              <a class="btn btn-ghost" data-config-href="mapa" href="https://www.google.com/maps/place/Capibaribe+Assist%C3%A9c/@0,0,15z/data=!4m17!1m10!3m9!1s0xe02e55ee2323a59:0x36408f55cdde579b!2sCapibaribe+Assist%C3%A9c!8m2!3d-8.0404704!4d-34.9481899!10e5!14m1!1BCgIgAQ!16s%2Fg%2F11_2jhxqdg!3m5!1s0xe02e55ee2323a59:0x36408f55cdde579b!8m2!3d-8.0404704!4d-34.9481899!16s%2Fg%2F11_2jhxqdg?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">Abrir no Google Maps</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Rodapé ===== -->
+  <footer>
+    <div class="container footer-in">
+      <p class="footer-brand">Capibaribe <span>Assistec</span></p>
+      <p>© <span data-config="ano">2026</span> Capibaribe Assistec · Assistência técnica de eletrônicos · Recife, PE</p>
+      <p><a data-wa href="https://wa.me/5581971131614?text=Ol%C3%A1%2C%20Capibaribe%20Assistec!%20Quero%20um%20or%C3%A7amento.%20Pode%20me%20ajudar%3F" target="_blank" rel="noopener noreferrer">Peça um orçamento no WhatsApp</a> · <a data-config-href="instagram" data-config-texto="instagramUsuario" href="https://www.instagram.com/capibaribe_assistec" target="_blank" rel="noopener noreferrer">@capibaribe_assistec</a></p>
+    </div>
+  </footer>
+
+  <!-- Voltar ao topo -->
+  <button class="back-top" type="button" aria-label="Voltar ao topo">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+  </button>
+
+  <!-- CTA fixo (só celular) -->
+  <a class="mobile-cta" data-wa href="https://wa.me/5581971131614?text=Ol%C3%A1%2C%20Capibaribe%20Assistec!%20Quero%20um%20or%C3%A7amento.%20Pode%20me%20ajudar%3F" target="_blank" rel="noopener noreferrer">Pedir orçamento no WhatsApp</a>
+
+  <script>
+    /* ================================================================
+       CONFIGURAÇÃO — edite aqui (vale para a página inteira).
+       WhatsApp, endereço, horário e Instagram abaixo são os reais.
+       ================================================================ */
+    const CONFIG = {
+      whatsappNumero: "5581971131614",            // só dígitos: DDI 55 + DDD 81 + número
+      whatsappExibicao: "(81) 97113-1614",
+      whatsappMensagem: "Olá, Capibaribe Assistec! Quero um orçamento. Pode me ajudar?",
+
+      enderecoLinhas: ["Rua Artur Wanderley, 221 – Várzea", "Recife – PE, 50740-310"],
+      mapaUrl: "https://www.google.com/maps/place/Capibaribe+Assist%C3%A9c/@0,0,15z/data=!4m17!1m10!3m9!1s0xe02e55ee2323a59:0x36408f55cdde579b!2sCapibaribe+Assist%C3%A9c!8m2!3d-8.0404704!4d-34.9481899!10e5!14m1!1BCgIgAQ!16s%2Fg%2F11_2jhxqdg!3m5!1s0xe02e55ee2323a59:0x36408f55cdde579b!8m2!3d-8.0404704!4d-34.9481899!16s%2Fg%2F11_2jhxqdg?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",   // URL oficial do Google Maps
+
+      horarioLinhas: ["Abre às 09:00 · Consultar disponibilidade"],
+      areaLinhas: ["Iputinga, Várzea, Recife e Camaragibe", "Visita técnica sob consulta, com retirada e entrega"],
+
+      googleNota: "5,0",
+      googleTotal: "15",
+
+      instagramUrl: "https://www.instagram.com/capibaribe_assistec",
+      instagramUsuario: "@capibaribe_assistec",
+
+      servicos: [
+        { titulo: "Montagem de desktops e watercooler custom", descricao: "Setups sob medida, montagem completa e loops personalizados." },
+        { titulo: "Placas-mãe, GPUs e reballing",     descricao: "Reparo de curto, BGA (reballing), troca de memória VRAM e diagnóstico avançado." },
+        { titulo: "Manutenção física e lógica",                 descricao: "Limpeza preventiva, revisão térmica, ajustes de sistema e testes em bancada." },
+        { titulo: "Reparo de celulares",                        descricao: "Troca de tela, bateria, conector de carga e reparo de placa." },
+        { titulo: "Atendimento a domicílio",                    descricao: "Suporte e visita técnica sob consulta, junto com retirada e entrega em Iputinga, Várzea, Recife e Camaragibe." }
+      ],
+
+      avaliacoes: [
+        { nome: "Matheus Valentim",     texto: "“Excelente profissional, atendimento maravilhoso, sem sombra de dúvidas voltarei mais vezes.”" },
+        { nome: "Dayane Santana",       texto: "“O profissional sempre esclarece as dúvidas e trabalha de forma impecável. Trabalho excelente!”" },
+        { nome: "Anderson Nascimento",  texto: "“Ótimo trabalho, excelente profissional.”" }
+      ]
+    };
+    /* ================= FIM DA CONFIGURAÇÃO ================= */
+
+    const waLink = (msg) => "https://wa.me/" + CONFIG.whatsappNumero + "?text=" + encodeURIComponent(msg);
+
+    // Hidratação isolada por bloco: um erro nunca impede os demais links de funcionarem.
+    // Logo: se a imagem falhar, volta pro wordmark em texto
+    try {
+      const logoImg = document.querySelector(".brand img");
+      if (logoImg) {
+        const semLogo = () => logoImg.parentElement.classList.add("sem-logo");
+        if (logoImg.complete && logoImg.naturalWidth === 0) semLogo();
+        else logoImg.addEventListener("error", semLogo);
+      }
+    } catch (err) { console.warn("Capibaribe Assistec: erro no fallback da logo", err); }
+
+    // Helper: escreve linhas de texto separadas por <br> via nós de texto
+    const porLinhas = (el, linhas) => {
+      if (!el) return;
+      el.replaceChildren();
+      linhas.forEach((linha, i) => {
+        if (i > 0) el.appendChild(document.createElement("br"));
+        el.appendChild(document.createTextNode(linha));
+      });
+    };
+
+    // WhatsApp
+    try {
+      document.querySelectorAll("[data-wa]").forEach((a) => { a.href = waLink(CONFIG.whatsappMensagem); });
+    } catch (err) { console.warn("Capibaribe Assistec: erro nos links de WhatsApp", err); }
+
+    // Endereço, área e horário (via createElement/textContent)
+    try {
+      porLinhas(document.querySelector('[data-config="endereco"]'), CONFIG.enderecoLinhas);
+      porLinhas(document.querySelector('[data-config="area"]'), CONFIG.areaLinhas);
+      porLinhas(document.querySelector('[data-config="horario"]'), CONFIG.horarioLinhas);
+    } catch (err) { console.warn("Capibaribe Assistec: erro em endereço/área/horário", err); }
+
+    // Instagram
+    try {
+      document.querySelectorAll('[data-config-href="instagram"]').forEach((a) => { a.href = CONFIG.instagramUrl; });
+    } catch (err) { console.warn("Capibaribe Assistec: erro no link do Instagram", err); }
+
+    // Google Maps (URL oficial)
+    try {
+      document.querySelectorAll('[data-config-href="mapa"]').forEach((a) => { a.href = CONFIG.mapaUrl; });
+    } catch (err) { console.warn("Capibaribe Assistec: erro no link do Google Maps", err); }
+
+    // Textos exibidos (telefone, @ do Instagram)
+    try {
+      document.querySelectorAll('[data-config-texto]').forEach((el) => {
+        const chave = el.getAttribute("data-config-texto");
+        if (CONFIG[chave]) el.textContent = CONFIG[chave];
+      });
+    } catch (err) { console.warn("Capibaribe Assistec: erro nos textos de contato", err); }
+
+    // Serviços: mantém o HTML estático (fallback) e só sincroniza o href de cada card
+    try {
+      document.querySelectorAll("#lista-servicos .service-item").forEach((a, i) => {
+        const s = CONFIG.servicos[i];
+        if (!s) return;
+        a.href = waLink("Olá, Capibaribe Assistec! Preciso de orçamento para: " + s.titulo + ".\nAparelho e modelo: \nProblema:");
+        a.target = "_blank";
+        a.rel = "noopener noreferrer";
+      });
+    } catch (err) { console.warn("Capibaribe Assistec: erro nos links de serviços", err); }
+
+    // Avaliações: mantém os cards estáticos e só sincroniza nota, total e textos
+    try {
+      document.querySelectorAll('[data-avaliacao="nota"]').forEach((el) => { el.textContent = CONFIG.googleNota; });
+      document.querySelectorAll('[data-avaliacao="total"]').forEach((el) => { el.textContent = CONFIG.googleTotal; });
+      document.querySelectorAll("#grade-avaliacoes .review-card").forEach((card, i) => {
+        const av = CONFIG.avaliacoes[i];
+        if (!av) return;
+        const nome = card.querySelector("h3");
+        const texto = card.querySelector("p");
+        if (nome) nome.textContent = av.nome;
+        if (texto) texto.textContent = av.texto;
+      });
+    } catch (err) { console.warn("Capibaribe Assistec: erro nas avaliações", err); }
+
+    // Reveal discreto ao rolar até o elemento
+    try {
+      const reduzMovimento = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      const io = new IntersectionObserver((entradas) => {
+        entradas.forEach((e) => {
+          if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
+        });
+      }, { threshold: 0.12, rootMargin: "0px 0px -8% 0px" });
+      document.querySelectorAll("[data-reveal]").forEach((el) => {
+        if (reduzMovimento) el.classList.add("in");
+        else io.observe(el);
+      });
+    } catch (err) { console.warn("Capibaribe Assistec: erro na animação de entrada", err); }
+
+    // Botão voltar ao topo
+    try {
+      const botaoTopo = document.querySelector(".back-top");
+      if (botaoTopo) {
+        const aoRolar = () => botaoTopo.classList.toggle("show", window.scrollY > 600);
+        window.addEventListener("scroll", aoRolar, { passive: true });
+        aoRolar();
+        botaoTopo.addEventListener("click", () => {
+          const reduz = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+          window.scrollTo({ top: 0, behavior: reduz ? "auto" : "smooth" });
+        });
+      }
+    } catch (err) { console.warn("Capibaribe Assistec: erro no botão voltar ao topo", err); }
+
+    // Ano automático no rodapé
+    try {
+      const ano = document.querySelector('[data-config="ano"]');
+      if (ano) ano.textContent = new Date().getFullYear();
+    } catch (err) { console.warn("Capibaribe Assistec: erro no ano do rodapé", err); }
+  </script>
+</body>
+</html>
